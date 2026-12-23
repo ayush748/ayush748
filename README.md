@@ -25,7 +25,7 @@
 <br/><br/>
 
 <!-- Animated architecture visual: externally hosted SVG -->
-<img width="100%" src="https://raw.githubusercontent.com/ayush748/ayush748/main/assets/3d-animation.svg" alt="Animated distributed systems architecture"/>
+<!-- <img width="100%" src="https://raw.githubusercontent.com/ayush748/ayush748/main/assets/3d-animation.svg" alt="Animated distributed systems architecture"/> -->
 
 </div>
 
