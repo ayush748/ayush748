@@ -1,9 +1,10 @@
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c6ff&height=240&section=header&text=Ayush%20Tiwari&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Full%20Stack%20%7C%20AI%20Engineering&descAlignY=62&descSize=19" alt="Ayush Tiwari"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=680&lines=Software+Engineer+%E2%80%A2+B.E.+CSE+%2727;Building+Scalable+Backend+%26+Distributed+Systems;Creating+AI-Powered+Full+Stack+Applications;1%2C200%2B+DSA+Problems+Solved" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=680&lines=Software+Engineer+%E2%80%A2+B.E.+CSE+%2727;Building+Scalable+Backend+%26+Distributed+Systems;Creating+AI-Powered+Full+Stack+Applications;1%2C200%2B+DSA+Problems+Solved" alt="Typing introduction"/>
 </a>
 
 <br/>
@@ -23,7 +24,8 @@
 
 <br/><br/>
 
-<img width="100%" src="./assets/3d-animation.svg" alt="3D Rotating Architecture Core"/>
+<!-- Animated architecture visual: externally hosted SVG -->
+<img width="100%" src="https://raw.githubusercontent.com/ayush748/ayush748/main/assets/3d-animation.svg" alt="Animated distributed systems architecture"/>
 
 </div>
 
@@ -40,12 +42,17 @@
 ```java
 public class AyushTiwari {
     String education = "B.E. CSE, Chandigarh University (2027)";
-    double cgpa      = 8.17;
-    String[] focus   = {
-        "Backend", "Distributed Systems",
-        "Full Stack", "GenAI"
+    double cgpa = 8.17;
+
+    String[] focus = {
+        "Backend",
+        "Distributed Systems",
+        "Full Stack",
+        "GenAI"
     };
-    String motto     = "Build things that solve real problems.";
+
+    String motto =
+        "Build things that solve real problems.";
 }
 ```
 
@@ -73,7 +80,8 @@ public class AyushTiwari {
 <td>
 
 ### 🧑‍💻 Software Developer Intern · Malloc IT Services
-> **Duration:** `September 2026 – November 2026` &nbsp;|&nbsp; **Mode:** `Remote`
+
+> **Duration:** `September 2026 – November 2026` | **Mode:** `Remote`
 
 - Contributed to client-facing projects spanning web development, database integration, and business workflow automation.
 - Built a construction ERP frontend prototype for **MUNSHIJI** featuring role-based dashboards and project management workflows.
@@ -92,6 +100,7 @@ public class AyushTiwari {
 <td width="50%" valign="top">
 
 ### 🏆 Contest Compiler
+
 *Full-stack coding contest & evaluation platform*
 
 Contests, problem-solving, and asynchronous code evaluation unified in a single app.
@@ -108,14 +117,16 @@ Contests, problem-solving, and asynchronous code evaluation unified in a single 
 - Built Convex HTTP Actions and REST-style endpoints for contests, participants, and submissions.
 - Integrated JDoodle for asynchronous code execution.
 - Synced Clerk users seamlessly via webhooks.
-- Implemented contest & submission tracking with Monaco Editor.
+- Implemented contest and submission tracking with Monaco Editor.
 - Engineered leaderboard and submission data pipelines.
 
 </details>
 </td>
+
 <td width="50%" valign="top">
 
 ### 📚 StudyNotion
+
 *End-to-end learning management system*
 
 Connects instructors and students with course creation, analytics, and payments.
@@ -137,10 +148,12 @@ Connects instructors and students with course creation, analytics, and payments.
 </details>
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### 🎙️ TwinMind
+
 *Real-time AI meeting copilot*
 
 Turns live audio conversations into contextual suggestions, fact-checks, and follow-ups.
@@ -162,12 +175,14 @@ Turns live audio conversations into contextual suggestions, fact-checks, and fol
 
 </details>
 </td>
+
 <td width="50%" valign="top">
 
 ### 🛒 Event-Driven E-Commerce
+
 *Distributed microservices architecture*
 
-Independent services communicating asynchronously with observability and auth.
+Independent services communicating asynchronously with observability and authentication.
 
 `Java 21` `Spring Boot` `Kafka` `PostgreSQL` `MongoDB` `Redis` `Kubernetes`
 
@@ -186,15 +201,19 @@ Independent services communicating asynchronously with observability and auth.
 </details>
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
 ### 🎥 SmartInterviewPlatform
+
 *Real-time technical interview platform*
 
 Live video interviews paired with collaborative coding challenges and role-based workflows for candidates and interviewers.
 
-`Next.js` `TypeScript` `Convex` `Stream Video` &nbsp;·&nbsp; [![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ayush748/SmartInterviewPlatform)
+`Next.js` `TypeScript` `Convex` `Stream Video`
+
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ayush748/SmartInterviewPlatform)
 
 </td>
 </tr>
@@ -202,8 +221,6 @@ Live video interviews paired with collaborative coding challenges and role-based
 
 <details>
 <summary><b>📂 More Projects</b></summary>
-
-<br/>
 
 | Project | Description | Repository |
 |---|---|---|
@@ -221,13 +238,15 @@ Live video interviews paired with collaborative coding challenges and role-based
 <div align="center">
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nextjs,redux,html,css,tailwind&perline=11" alt="Languages and frontend"/>
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nextjs,redux,html,css,tailwind&perline=11" alt="Languages and frontend"/>
 </p>
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,kafka,mongodb,mysql,postgres,redis&perline=11" alt="Backend and databases"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,kafka,mongodb,mysql,postgres,redis&perline=11" alt="Backend and databases"/>
 </p>
+
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,postman,vercel,linux,vscode&perline=11" alt="Infrastructure and tools"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,postman,vercel,linux,vscode&perline=11" alt="Infrastructure and tools"/>
 </p>
 
 </div>
@@ -246,8 +265,11 @@ Live video interviews paired with collaborative coding challenges and role-based
 <div align="center">
 
 <a href="https://leetcode.com/u/ayush20040201"><img src="https://img.shields.io/badge/LeetCode-Max%201676-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=1a1b27" alt="LeetCode"/></a>
+
 <img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%201617-8B6B57?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1b27" alt="CodeChef"/>
+
 <img src="https://img.shields.io/badge/Codeforces-Pupil%201257-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=1F8ACB&labelColor=1a1b27" alt="Codeforces"/>
+
 <img src="https://img.shields.io/badge/DSA-1%2C200%2B%20Solved-00C853?style=for-the-badge&labelColor=1a1b27" alt="DSA problems solved"/>
 
 </div>
@@ -263,6 +285,7 @@ Live video interviews paired with collaborative coding challenges and role-based
 ### 🔬 Publication
 
 **The Deep Learning and Explainable AI Based Prediction of Apple Rust Disease**
+
 *Co-author · Accepted at `ICI3T 2026`*
 
 - Applied **MobileNetV2** transfer learning across **3,171** PlantVillage images, achieving **98.67% accuracy**.
@@ -289,6 +312,7 @@ Live video interviews paired with collaborative coding challenges and role-based
 <div align="center">
 
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=ayush748&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00c6ff&icon_color=70a5fd" alt="GitHub stats"/>
+
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush748&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00c6ff" alt="Top languages"/>
 
 <br/>
@@ -308,7 +332,9 @@ Live video interviews paired with collaborative coding challenges and role-based
 ### 🤝 Open to Software Engineering, Backend, Full-Stack & AI Opportunities
 
 <a href="mailto:iamayush522@gmail.com"><img src="https://img.shields.io/badge/Let's_Connect-00C6FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email me"/></a>
+
 <a href="https://www.linkedin.com/in/ayushtiwariknp"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn"/></a>
+
 <a href="https://portfolio-beta-azure-77xu6h20dr.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00C6FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b27" alt="Portfolio"/></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c6ff&height=120&section=footer" alt="Footer"/>
