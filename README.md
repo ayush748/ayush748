@@ -21,6 +21,10 @@
 
 [About](#-about-me) • [Experience](#-experience) • [Projects](#-featured-projects) • [Tech Stack](#-tech-stack) • [Competitive Programming](#-competitive-programming) • [Research](#-research--achievements) • [Stats](#-github-stats)
 
+<br/><br/>
+
+<img width="100%" src="./assets/3d-animation.svg" alt="3D Rotating Architecture Core"/>
+
 </div>
 
 ---
