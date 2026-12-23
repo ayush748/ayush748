@@ -1,24 +1,21 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:232526,100:414345&height=230&section=header&text=AYUSH%20TIWARI&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%7C%20Full%20Stack%20%7C%20AI&descAlignY=59&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c6ff&height=240&section=header&text=Ayush%20Tiwari&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Full%20Stack%20%7C%20AI%20Engineering&descAlignY=60&descSize=18" alt="Ayush Tiwari"/>
 
-<a href="mailto:iamayush522@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/ayushtiwariknp">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/ayush748">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/ayush20040201">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Building+scalable+backend+systems;Creating+AI-powered+applications;1%2C200%2B+DSA+problems+solved" alt="Typing introduction"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ayush748&style=flat-square&color=blueviolet&label=PROFILE+VIEWS"/>
+<a href="https://portfolio-beta-azure-77xu6h20dr.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/ayushtiwariknp"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:iamayush522@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/ayush20040201"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=ayush748&style=flat-square&color=00c6ff&label=PROFILE+VIEWS" alt="Profile views"/>
+
+<br/>
+
+[About](#-about-me) • [Experience](#-experience) • [Projects](#-featured-projects) • [Tech Stack](#-tech-stack) • [Research](#-research) • [Stats](#-github-stats)
 
 </div>
 
@@ -26,228 +23,172 @@
 
 ## 👋 About Me
 
+I'm a Computer Science undergraduate who enjoys building reliable software, designing backend systems and creating AI-powered applications.
+
 ```java
 public class AyushTiwari {
-
-    String name = "Ayush Tiwari";
-    String education = "B.E. Computer Science & Engineering";
-    String university = "Chandigarh University";
-    String graduation = "2027";
-    double cgpa = 8.17;
-
-    String[] interests = {
-        "Backend Engineering",
-        "Full Stack Development",
-        "Distributed Systems",
-        "AI / GenAI Engineering",
-        "Software Engineering"
-    };
-
-    String currentFocus =
-        "Building scalable software and solving engineering problems";
+    String education  = "B.E. CSE, Chandigarh University (2027)";
+    double cgpa       = 8.17;
+    String[] focus    = { "Backend", "Distributed Systems", "Full Stack", "GenAI" };
+    String motto      = "Build things that solve real problems.";
 }
 ```
 
-I'm a Computer Science undergraduate passionate about developing reliable software, designing backend systems, integrating external services, and building AI-powered applications.
+---
 
-- 🎓 B.E. Computer Science & Engineering at Chandigarh University.
-- 💻 Interested in Backend Engineering and Full-Stack Software Development.
-- ⚙️ Hands-on experience with REST APIs, webhooks, authentication and asynchronous workflows.
-- 🤖 Exploring LLM applications, AI integrations and speech-to-text systems.
-- 🧠 Solved 1,200+ Data Structures and Algorithms problems.
-- 🔬 Research co-author in Deep Learning and Explainable AI.
-- 💼 Software Developer Intern at Malloc IT Services.
+## 💼 Experience
+
+### Software Developer Intern · Malloc IT Services
+`September 2026 – November 2026` · `Remote`
+
+- Contributed to client-facing projects involving web development, database integration and business workflow automation.
+- Developed a construction ERP frontend prototype for **MUNSHIJI** with role-based dashboards and project management workflows.
+- Worked on a Student Management System using **React, Node.js, Express.js and MySQL**.
 
 ---
 
-## ⚡ Technology Stack
+## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Languages**
+### 🏆 Contest Compiler
+**Coding contest platform**
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts&theme=dark"/>
+Contests, problem-solving and code evaluation in one app.
 
-**Frontend Engineering**
+`Next.js` `TypeScript` `Convex` `Clerk` `JDoodle`
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind&theme=dark"/>
+[**Source →**](https://github.com/AshutoshYadav08/ContestCompilerMajor)
 
-**Backend Engineering**
+<details>
+<summary>My contributions</summary>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,django&theme=dark"/>
+- Built Convex HTTP Actions and REST-style endpoints for contests, participants and submissions.
+- Integrated JDoodle for asynchronous code execution.
+- Synced Clerk users through webhooks.
+- Implemented contest and submission tracking.
+- Integrated Monaco Editor.
+- Worked on leaderboard and submission data.
 
-**Database & Infrastructure**
+</details>
+</td>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,docker,kubernetes,aws&theme=dark"/>
+### 📚 StudyNotion
+**Learning management system**
 
-**Developer Tools**
+Connects instructors and students through online courses.
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,linux,vscode&theme=dark"/>
+`React` `Redux` `Node.js` `Express` `MongoDB` `Razorpay`
 
-</div>
+[**Source →**](https://github.com/ayush748/ELearningPlatform)
 
-**Backend & API:** REST APIs, JWT, RBAC, Webhooks, Spring Boot, Node.js, Express.js.
-
-**Distributed Systems:** Apache Kafka, Microservices, Event-Driven Architecture, API Gateway, Idempotency.
-
-**AI Engineering:** LLM API Integration, Prompt Engineering, Structured JSON Outputs, Speech-to-Text, RAG Fundamentals.
-
-**Computer Science:** DSA, OOP, DBMS, Operating Systems, Computer Networks, System Design.
-
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-### Projects that represent my engineering journey
-
-</div>
-
-## 01. Contest Compiler — Coding Contest Platform
-
-<a href="https://github.com/AshutoshYadav08/ContestCompilerMajor">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Convex-EE342F?style=flat-square&logo=convex"/>
-<img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/JDoodle-API-3776AB?style=flat-square"/>
-
-A coding contest platform designed to bring programming contests, problem-solving and code evaluation into one application.
-
-**Key Engineering Contributions**
-
-- Built backend workflows using Convex HTTP Actions and REST-style endpoints for contests, participants and submissions.
-- Integrated JDoodle API for asynchronous code execution and evaluation.
-- Synchronized Clerk users with the application backend through webhooks.
-- Implemented contest and submission tracking workflows.
-- Integrated Monaco Editor for an interactive coding experience.
-- Worked on leaderboard and submission-related data management.
-
----
-
-## 02. StudyNotion — Learning Management System
-
-<a href="https://github.com/ayush748/ELearningPlatform">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square"/>
-
-An end-to-end learning management platform connecting instructors and students through online courses.
-
-**Key Engineering Contributions**
+<details>
+<summary>My contributions</summary>
 
 - Developed student and instructor portals.
-- Implemented course publishing, video uploads and course analytics.
-- Integrated Razorpay for online course payments.
-- Used Cloudinary for media storage and management.
-- Implemented JWT authentication and OTP verification.
-- Integrated Nodemailer for email notifications and account workflows.
+- Implemented course publishing, video uploads and analytics.
+- Integrated Razorpay payments.
+- Used Cloudinary for media storage.
+- Added JWT authentication and OTP verification.
+- Integrated Nodemailer for account emails.
 
----
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## 03. TwinMind — AI Meeting Copilot
+### 🎙️ TwinMind
+**AI meeting copilot**
 
-<a href="https://twin-mind-live-suggestions-web-app.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-Visit%20Application-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/ayush748/TwinMind-Live-Suggestions-Web-App">
-<img src="https://img.shields.io/badge/GITHUB-Source%20Code-181717?style=for-the-badge&logo=github"/>
-</a>
+Turns live conversations into contextual suggestions.
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss"/>
-<img src="https://img.shields.io/badge/Groq-Whisper-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM-AI-purple?style=flat-square"/>
+`Next.js` `React` `Tailwind` `Groq Whisper` `LLM`
 
-An AI-powered meeting assistant that transforms real-time meeting conversations into useful contextual suggestions.
+[**Live Demo →**](https://twin-mind-live-suggestions-web-app.vercel.app/) · [**Source →**](https://github.com/ayush748/TwinMind-Live-Suggestions-Web-App)
 
-**Key Engineering Contributions**
+<details>
+<summary>My contributions</summary>
 
-- Processed meeting audio in approximately 30-second chunks using Groq Whisper Large V3.
-- Generated transcripts for LLM-based contextual analysis.
-- Designed structured JSON prompts for suggested questions, fact-checking and follow-up actions.
-- Implemented sliding-window context management.
-- Developed full-transcript AI chat functionality.
-- Added session export for use after meetings.
+- Processed audio in ~30-second chunks with Whisper Large V3.
+- Generated transcripts for LLM analysis.
+- Designed JSON prompts for questions, fact-checks and follow-ups.
+- Implemented sliding-window context.
+- Built full-transcript AI chat and session export.
 
----
+</details>
+</td>
+<td width="50%" valign="top">
 
-## 04. Event-Driven E-Commerce Platform
+### 🛒 Event-Driven E-Commerce
+**Distributed microservices system**
 
-<a href="https://github.com/ayush748/Event-Driven-E-Commerce-Platform">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
+Independent services communicating asynchronously.
 
-<img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes"/>
+`Java 21` `Spring Boot` `Kafka` `PostgreSQL` `MongoDB` `Redis` `Kubernetes`
 
-A distributed e-commerce system built around independent services and asynchronous communication.
+[**Source →**](https://github.com/ayush748/Event-Driven-E-Commerce-Platform)
 
-**Key Engineering Contributions**
+<details>
+<summary>My contributions</summary>
 
-- Developed independent Order and Inventory microservices.
-- Implemented Kafka-based asynchronous inventory reservation and restoration.
-- Designed idempotent event processing backed by PostgreSQL.
-- Used MongoDB for order persistence and Redis for caching.
-- Implemented Keycloak, OpenID Connect, JWT and RBAC.
-- Deployed containers using Minikube.
-- Integrated Prometheus, Actuator and Micrometer for monitoring.
+- Developed Order and Inventory microservices.
+- Built Kafka-based inventory reservation and restoration.
+- Designed idempotent event processing with PostgreSQL.
+- Used MongoDB for orders and Redis for caching.
+- Secured with Keycloak, OpenID Connect, JWT and RBAC.
+- Deployed on Minikube with Prometheus, Actuator and Micrometer.
 
----
+</details>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-## 05. SmartInterviewPlatform — Real-Time Interview Platform
+### 🎥 SmartInterviewPlatform
+Real-time interviews with video calls, coding challenges and candidate/interviewer roles.
 
-<a href="https://github.com/ayush748/SmartInterviewPlatform">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
+`Next.js` `TypeScript` `Convex` `Stream Video` · [**Source →**](https://github.com/ayush748/SmartInterviewPlatform)
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript"/>
-<img src="https://img.shields.io/badge/Convex-EE342F?style=flat-square"/>
-<img src="https://img.shields.io/badge/Stream%20Video-005FFF?style=flat-square"/>
+</td>
+</tr>
+</table>
 
-- Real-time video calls.
-- Integrated coding challenges.
-- Candidate and interviewer role management.
-- Real-time interview workflows.
+<details>
+<summary><b>📂 More projects</b></summary>
 
----
-
-## 06. Other Projects
-
-| Project | Description | Repository |
+| Project | Description | Link |
 |---|---|---|
 | ASP.NET Core Microservices E-Commerce | .NET backend and full-stack e-commerce | [Source](https://github.com/ayush748/aspnetcore-microservices-ecommerce) |
 | CodeShare Platform | Code-sharing application | [Source](https://github.com/ayush748/CodeShare-Platfrom) |
 | Job Website | Job-related web application | [Source](https://github.com/ayush748/jobwebsite) |
 | Student Management System | Student management application | [Source](https://github.com/ayush748/sms) |
 
+</details>
+
 ---
 
-## 💼 Professional Experience
+## ⚡ Tech Stack
 
-### Malloc IT Services — Software Developer Intern
+<div align="center">
 
-**June 2026 – September 2026 | Remote**
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nextjs,redux,html,css,tailwind&perline=11" alt="Languages and frontend"/>
 
-- Contributed to client-facing software projects involving web development, database integration and business workflow automation.
-- Developed a construction ERP frontend prototype for MUNSHIJI with role-based dashboards and project management workflows.
-- Worked on a Student Management System using React, Node.js, Express.js and MySQL.
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,kafka,mongodb,mysql,postgres,redis&perline=11" alt="Backend and databases"/>
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,postman,vercel,linux,vscode&perline=11" alt="Infrastructure and tools"/>
+
+</div>
+
+| Area | Skills |
+|---|---|
+| **Backend & API** | REST APIs, JWT, RBAC, Webhooks, Spring Boot, Node.js, Express.js |
+| **Distributed Systems** | Kafka, Microservices, Event-Driven Architecture, API Gateway, Idempotency |
+| **AI Engineering** | LLM APIs, Prompt Engineering, Structured Outputs, Speech-to-Text, RAG Fundamentals |
+| **CS Fundamentals** | DSA, OOP, DBMS, Operating Systems, Networks, System Design |
 
 ---
 
@@ -255,102 +196,50 @@ A distributed e-commerce system built around independent services and asynchrono
 
 <div align="center">
 
-<a href="https://leetcode.com/u/ayush20040201">
-<img src="https://img.shields.io/badge/LeetCode-1676%20Max%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-3%20Star%20%7C%201617-5B4638?style=for-the-badge&logo=codechef"/>
-</a>
-
-<a href="https://codeforces.com/">
-<img src="https://img.shields.io/badge/Codeforces-Pupil%20%7C%201257-1F8ACB?style=for-the-badge&logo=codeforces"/>
-</a>
+<a href="https://leetcode.com/u/ayush20040201"><img src="https://img.shields.io/badge/LeetCode-Max%201676-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%201617-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+<img src="https://img.shields.io/badge/Codeforces-Pupil%201257-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+<img src="https://img.shields.io/badge/DSA-1200%2B%20Solved-00C853?style=for-the-badge" alt="DSA problems solved"/>
 
 </div>
 
-- 1,200+ DSA problems solved.
-- LeetCode maximum rating: 1676.
-- LeetCode current rating: 1670 (previously reported).
-- CodeChef: 3-Star, 1617.
-- Codeforces: Pupil, 1257 maximum.
-
 ---
 
-## 🔬 Research & Publications
+## 🔬 Research
 
-### The Deep Learning and Explainable AI Based Prediction of Apple Rust Disease
+**The Deep Learning and Explainable AI Based Prediction of Apple Rust Disease**
+*Co-author · Accepted at ICI3T 2026*
 
-**Co-author | Accepted at ICI3T 2026**
-
-- Contributed to MobileNetV2 transfer learning using 3,171 PlantVillage images.
+- Contributed to MobileNetV2 transfer learning on 3,171 PlantVillage images.
 - Compared approaches with ResNet-50, DenseNet201 and VGG-16.
-- Applied Grad-CAM, LIME and SHAP for model explainability.
-- The study reported 98.67% accuracy.
+- Applied Grad-CAM, LIME and SHAP for explainability.
+- The study reported **98.67% accuracy**.
 
 ---
 
 ## 🏆 Achievements & Certifications
 
-- Selected for Chandigarh University's Super Elite Kargil Batch for three consecutive semesters.
-- Solved 1,200+ DSA problems.
-- NPTEL — Cloud Computing.
-- 100xDevs — Full Stack Web Development.
+- 🎖️ Selected for Chandigarh University's Super Elite Kargil Batch for three consecutive semesters.
+- ☁️ NPTEL: Cloud Computing.
+- 🌐 100xDevs: Full Stack Web Development.
 
 ---
 
-## 📈 GitHub Analytics
+## 📈 GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayush748&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ayush748&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush748&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush748&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ayush748&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ayush748&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5"/>
-
-</div>
+<img src="https://streak-stats.demolab.com?user=ayush748&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 ---
 
-## 🎯 Current Focus
+### 🤝 Open to Software Engineering, Backend, Full-Stack and AI opportunities
 
-- Backend engineering and scalable API development.
-- Distributed systems and event-driven architecture.
-- Microservices using Java and Spring Boot.
-- AI-powered software and LLM integrations.
-- System Design and Data Structures & Algorithms.
+<a href="mailto:iamayush522@gmail.com"><img src="https://img.shields.io/badge/Let's%20Connect-00C6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-**Interested in Software Engineering, Backend Development, Full-Stack Development and AI Engineering opportunities.**
-
-<a href="mailto:iamayush522@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/ayushtiwariknp">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://portfolio-beta-azure-77xu6h20dr.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
-<br/><br/>
-
-### "Build things that solve real problems."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:232526,100:414345&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c6ff&height=120&section=footer" alt="Footer"/>
 
 </div>
